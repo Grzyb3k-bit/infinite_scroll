@@ -62,11 +62,8 @@ function App() {
       </h1>
 
       {users.map((user) => (
-        <div
-          key={user.id}
-          className="flex justify-center border-2 border-amber-200 gap-2.5 mb-5"
-        >
-          <div className="w-[600px] h-[700px] flex flex-col justify-between rounded-lg shadow-2xl overflow-hidden">
+        <div key={user.id} className="flex justify-center  gap-2.5 mb-5">
+          <div className="w-[600px] h-[700px] flex flex-col justify-between rounded-lg shadow-2xl overflow-hidden border-2 border-amber-200">
             <div className="flex items-center p-4">
               <img
                 src={user.image}
